@@ -188,6 +188,14 @@ main:focus {
   line-height: 0.95;
 }
 
+.hero__role {
+  margin-top: 1.25rem;
+  color: var(--on-pine-soft);
+  font-size: clamp(1.125rem, 1.1rem + 0.125vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.4;
+} /* 18px to 20px */
+
 .hero__statement {
   max-width: 34ch;
   margin-top: 1.75rem;
